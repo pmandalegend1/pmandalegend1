@@ -59,7 +59,7 @@ Venue : `IEEE TEMSCON-ASPAC 2026, Rajkot, India`
 
 Venue : `IEEE ICUIS 2026, Coimbatore, India`
 
-**[Paper link](https://ieeexplore.ieee.org/abstract/document/11791048casa_token=le2AkancBekAAAAA:RThXz4b_wrno7s8X0q0LymjAOA_6FmAJnv72rHigI7eaczCqUqq68zU0xenXZKNrLqWc5WvfqWQW)
+- [Paper link](https://ieeexplore.ieee.org/document/11791048/)
 <br>
 
 ### Selected For
