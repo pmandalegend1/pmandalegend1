@@ -49,25 +49,16 @@ Interdisciplinary research in `AI`/ `ML`/ `LLMs`/`DL`
 </td>
 <td width="45%" valign="top">
 
-### Publications (2)
+### My Publications - ([Link](https://scholar.google.com/citations?hl=en&user=ZBu8WN0AAAAJ))
 
-1. **Modeling Delay Propagation Without Meteorological Data via a Rotation-Aware Approach** ([code](https://github.com/pmandalegend1/Flight_delay_prediction_without_over-relying_on_meteorological_data))
+1. **Modeling Delay Propagation Without Meteorological Data via Rotation-Aware Approach** ([code](https://github.com/pmandalegend1/Flight_delay_prediction_without_over-relying_on_meteorological_data)) | [Paper Link](https://doi.org/10.1109/TEMSCON-ASPAC69489.2026.11832893)
 
-Venue : `IEEE TEMSCON-ASPAC 2026, Rajkot, India`
+   
+  Venue : `IEEE TEMSCON-ASPAC 2026, Rajkot, India`
 
-2. **Dissecting Attention-Driven Discriminability in Deep Convolutional Networks for Fluorescence Microscopy-Based Nuclear Injury Profiling in Ethanol-Stressed Colonic Epithelium**,
-
-Venue : `IEEE ICUIS 2026, Coimbatore, India`
-
-- [Paper link](https://ieeexplore.ieee.org/document/11791048/)
-<br>
-
-### Selected For
-
-| | Program | Status |
-|--|---------|--------|
-| 1 | McKinsey Forward Learn '26 | Completed |
-| 2 | GSSoC '26, AI Agents Track | Completed |
+2. **Dissecting Attention-Driven Discriminability in Deep Convolutional Networks for Fluorescence Microscopy-Based Nuclear Injury Profiling in Ethanol-Stressed Colonic Epithelium** | [Paper link](https://ieeexplore.ieee.org/document/11791048/)
+   
+  Venue : `IEEE ICUIS 2026, Coimbatore, India`
 
 <br>
 
@@ -77,6 +68,15 @@ Venue : `IEEE ICUIS 2026, Coimbatore, India`
 |------|----|
 | **Webwiz** (AI/ML team member) | [Tasks](https://github.com/pmandalegend1/WebWiz-tasks) |
 | **OpenCode** (AI/ML team member) | [Tasks](https://github.com/pmandalegend1/OPENCODE-tasks) |
+
+<br>
+
+### Some side quests:
+
+1. McKinsey Forward Learn '26
+2. GSSoC '26, AI Agents Track
+
+<br>
 
 </td>
 </tr>
